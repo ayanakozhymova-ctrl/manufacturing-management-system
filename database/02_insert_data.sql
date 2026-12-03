@@ -1,7 +1,4 @@
--- =====================================================================
--- CASE 23: MANUFACTURING MANAGEMENT SYSTEM — тест деректері (PostgreSQL)
--- Алдымен 01_ddl_manufacturing.sql орындалуы тиіс
--- =====================================================================
+-- CASE 23: MANUFACTURING MANAGEMENT SYSTEM — тест деректері
 
 -- units: 8 жазба
 INSERT INTO units (unit_id, unit_name, unit_code) VALUES
